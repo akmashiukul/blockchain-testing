@@ -1,0 +1,70 @@
+{
+	"compiler": {
+		"version": "0.8.21+commit.d9974bed"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_admin",
+						"type": "address"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "admin",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"smartLC.sol": "Adminable"
+		},
+		"evmVersion": "paris",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"smartLC.sol": {
+			"keccak256": "0xbadcabe0b245226a4c1fe9f48e487e07fe0d44e706e181a3c1b1f2b36c1918e2",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://e9396d367aaf161ded1e977fef2516995b36d19f065e852acfedfc1c9f1a995a",
+				"dweb:/ipfs/QmRFcfv9EyNg3Qy7bZAg8HrdMQ1YRcFfudDquVVNsymuyg"
+			]
+		}
+	},
+	"version": 1
+}

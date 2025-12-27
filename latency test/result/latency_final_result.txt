@@ -1,0 +1,72 @@
+===================================================
+   STARTING MASTER LATENCY TEST (50, 100, 200)     
+===================================================
+
+---------------------------------------------------
+Testing Endpoint: /check-user (Read-Only)
+---------------------------------------------------
+>>> Batch Size: 50
+..................................................
+>>> AVG LATENCY: 0.0203268s
+>>> Batch Size: 100
+....................................................................................................
+>>> AVG LATENCY: 0.019296s
+>>> Batch Size: 200
+........................................................................................................................................................................................................
+>>> AVG LATENCY: 0.0196359s
+
+---------------------------------------------------
+Testing Endpoint: /create-deal
+---------------------------------------------------
+>>> Batch Size: 50 requests
+..................................................
+>>> Finished 50 requests. AVG LATENCY: 0.062606s
+>>> Batch Size: 100 requests
+....................................................................................................
+>>> Finished 100 requests. AVG LATENCY: 0.0640651s
+>>> Batch Size: 200 requests
+........................................................................................................................................................................................................
+>>> Finished 200 requests. AVG LATENCY: 0.0640795s
+
+---------------------------------------------------
+Testing Endpoint: /approve-deal
+---------------------------------------------------
+>>> Batch Size: 50 requests
+..................................................
+>>> Finished 50 requests. AVG LATENCY: 0.186032s
+>>> Batch Size: 100 requests
+....................................................................................................
+>>> Finished 100 requests. AVG LATENCY: 0.182101s
+>>> Batch Size: 200 requests
+........................................................................................................................................................................................................
+>>> Finished 200 requests. AVG LATENCY: 0.171701s
+
+---------------------------------------------------
+Testing Endpoint: /deposit
+---------------------------------------------------
+>>> Batch Size: 50 requests
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+>>> Finished 50 requests. AVG LATENCY: 0.0212676s
+>>> Batch Size: 100 requests
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+>>> Finished 100 requests. AVG LATENCY: 0.0224617s
+>>> Batch Size: 200 requests
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+>>> Finished 200 requests. AVG LATENCY: 0.0240021s
+
+---------------------------------------------------
+Testing Endpoint: /verify-delivery
+---------------------------------------------------
+>>> Batch Size: 50 requests
+..................................................
+>>> Finished 50 requests. AVG LATENCY: 0.148294s
+>>> Batch Size: 100 requests
+....................................................................................................
+>>> Finished 100 requests. AVG LATENCY: 0.146665s
+>>> Batch Size: 200 requests
+........................................................................................................................................................................................................
+>>> Finished 200 requests. AVG LATENCY: 0.145134s
+
+===================================================
+             ALL TESTS COMPLETED                   
+===================================================

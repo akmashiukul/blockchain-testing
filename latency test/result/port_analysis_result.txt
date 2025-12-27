@@ -1,0 +1,25 @@
+===================================================
+       THOROUGH PORT ANALYSIS REPORT               
+===================================================
+
+[LEVEL 1] Checking Raw TCP Connection...
+ - Node Server Port 3000 : OPEN
+ - Ganache Blockchain Port 7545 : OPEN
+
+[LEVEL 2] Direct Blockchain Latency Port 7545...
+ - Ganache Response Time: 0.003150s
+
+[LEVEL 3] Application Processing Latency Port 3000...
+ - Node API Response Time: 0.052788s
+
+===================================================
+                  ANALYSIS SUMMARY                 
+===================================================
+Direct Blockchain Time : 0.003150s
+Total App Request Time : 0.052788s
+Server Processing Overhead: ~0.049638s
+
+INTERPRETATION:
+1. Blockchain Time high? -> Ganache is overloaded.
+2. Overhead high? -> server.js logic is slow.
+===================================================

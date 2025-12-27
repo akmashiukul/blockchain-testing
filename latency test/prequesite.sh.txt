@@ -1,0 +1,26 @@
+# --- 1. SETUP VARIABLES ---
+export IMPORTER_ADDR="0xCA678b68CbFD75B4E2Ff67d6Bc3aee27A4E5AA0d"
+export EXPORTER_ADDR="0x2813593f3F94D848aDfF74bAfE6d1002A724515E"
+
+# --- 2. REGISTER IMPORTER ---
+echo "Registering Importer..."
+curl -X POST -H "Content-Type: application/json" \
+-d "{\"name\": \"Imp\", \"role\": \"importer\", \"userAddress\": \"$IMPORTER_ADDR\"}" \
+http://localhost:3000/register
+
+# --- 3. REGISTER EXPORTER ---
+echo -e "\nRegistering Exporter..."
+curl -X POST -H "Content-Type: application/json" \
+-d "{\"name\": \"Exp\", \"role\": \"exporter\", \"userAddress\": \"$EXPORTER_ADDR\"}" \
+http://localhost:3000/register
+
+# --- 4. VERIFY BOTH USERS (Admin Action) ---
+echo -e "\nVerifying Importer..."
+curl -X POST -H "Content-Type: application/json" \
+-d "{\"targetUserAddress\": \"$IMPORTER_ADDR\"}" \
+http://localhost:3000/verify
+
+echo -e "\nVerifying Exporter..."
+curl -X POST -H "Content-Type: application/json" \
+-d "{\"targetUserAddress\": \"$EXPORTER_ADDR\"}" \
+http://localhost:3000/verify
